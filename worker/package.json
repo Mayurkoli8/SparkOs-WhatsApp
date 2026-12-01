@@ -12,7 +12,7 @@
     "test": "tsc -p tsconfig.test.json && node --require ./.test-build/test/setup.js --test .test-build/test/*.test.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "@whiskeysockets/baileys": "7.0.0",
     "express": "5.1.0",
     "pino": "9.7.0",
     "qrcode": "1.5.4"
